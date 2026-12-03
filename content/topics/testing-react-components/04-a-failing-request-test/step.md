@@ -84,7 +84,7 @@ Put `Retry` back.
 ### Why test the failure at all
 
 On your computer the data file is always there, so the error branch never runs, and a mistake in it, such as rendering `{error}` where `{error.message}` belongs, stays hidden until a visitor's request fails.
-A test with a mock that fails runs that branch every time, in a second, and is the evidence the Capstone asks for in its verification cases and in the defense.
+A test with a mock that fails runs that branch every time, in a second, and is the evidence the Capstone asks for in its verification cases and that you can show in your presentation.
 
 ### Your Capstone's five tests
 

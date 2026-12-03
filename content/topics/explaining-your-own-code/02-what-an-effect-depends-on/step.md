@@ -3,7 +3,7 @@ title: What each effect depends on
 mode: read
 ---
 
-The second defense question is about async data: when does a request start, what starts it again, and what happens to the old one.
+A second likely question is about async data: when does a request start, what starts it again, and what happens to the old one.
 In a React app the answer is almost always in an effect's dependency array, so the skill is to read that array and say which user actions change a value in it.
 Step through the picture first: render, commit, the effect, and the cleanup that runs before the effect runs again.
 
@@ -88,7 +88,7 @@ The user types `soup` into the search on the recipes page. How many requests sta
 
 Both are on the Capstone brief's list of common mistakes, phrased as fetching on every render and as showing the first record whatever the `:id` says.
 
-### Saying it in the defense
+### Saying it in your presentation
 
 "`RecipePage` loads its recipe with `useFetch`, whose effect depends on the URL, which is built from the `id` in the address; when the id changes, the cleanup aborts the old request and the effect starts the new one."
 Then open the Network tab, set it to Slow 4G, press **Next recipe** and then **Back** before the recipe loads, and show the cancelled row.

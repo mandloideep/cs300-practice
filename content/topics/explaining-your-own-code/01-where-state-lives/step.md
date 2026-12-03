@@ -3,7 +3,7 @@ title: Where each piece of state lives
 mode: read
 ---
 
-In the Capstone defense you will be asked to trace your own app: where a value lives, who can change it, and what re-renders when it changes.
+In your Capstone presentation, you may be asked to trace your own app: where a value lives, who can change it, and what re-renders when it changes.
 The way to answer quickly is to have asked yourself first, and the way to practice is on code you did not write, where you cannot answer from memory.
 This topic uses a small recipe app: a list of recipes with a search, a page for each recipe, and a shopping list that collects ingredients.
 Step through the picture first: data goes down as props, and events come up as calls to functions a parent passed down.
@@ -118,11 +118,11 @@ A user sets **Servings** to 4 on Tomato soup, then presses **Next recipe**. What
 ```
 
 Both addresses match the same route, so React renders the same component at the same place in the tree and keeps its state; only `id` changed.
-That is a fair defense question, and "I did not know" is a worse answer than "React keeps it, and here is how I would reset it": a small route component that reads `id` with `useParams` and renders `<RecipePage key={id} ... />` makes each recipe a new component, or the servings could move into the address.
+That is a fair presentation question, and "I did not know" is a worse answer than "React keeps it, and here is how I would reset it": a small route component that reads `id` with `useParams` and renders `<RecipePage key={id} ... />` makes each recipe a new component, or the servings could move into the address.
 
 ## A state map
 
-Write a map like this one for your own Capstone before the defense; it is the answer to "where does this live?" for every value.
+Write a map like this one for your own Capstone before you present; it is the answer to "where does this live?" for every value.
 
 | Value | Lives in | Changed by | Read by |
 | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ Two components that are not parent and child need the list: the navigation, whic
 State lives in the closest component above everything that reads it, which here is `App`, as [Events and lifting state](#/topic/events-and-lifting-state/2) showed.
 The search is different: only one page reads it, and it belongs in the address so that a link can carry it.
 
-### Saying it in the defense
+### Saying it in your presentation
 
 A good answer names the component, the hook, and the path of a change: "The shopping list is `useState` in `App`, because the navigation and the list page both read it; the recipe page changes it by calling `onAdd`, which is `handleAdd`."
 Then open the file and point at the line.

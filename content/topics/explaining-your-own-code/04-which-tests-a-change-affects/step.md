@@ -3,7 +3,7 @@ title: Which tests a small change affects
 mode: read
 ---
 
-The last part of the defense is a small change your instructor selects: you explain how you would make it, or make it, and say which checks it affects.
+Your instructor's questions may include one small change to your app: you explain how you would make it and say which checks it affects.
 The first half is knowing where the behavior lives, which the last three steps practiced; the second half is knowing which tests look at it, before you run them.
 This step reads the recipe app's tests as a map, predicts the effect of four changes, and ends with a short script for rehearsing on your own app.
 
@@ -41,7 +41,7 @@ The change: the search should also match ingredients, so `onion` finds both soup
 ```
 
 The filter test still passes, because names still match; nothing yet checks the new behavior.
-Say so in the defense, and name the test you would add: type `onion`, expect the two soups.
+Say so in your presentation, and name the test you would add: type `onion`, expect the two soups.
 
 ```predict
 The change: move `shoppingList` and its `useState` into `ShoppingListPage`. Which test fails first?
@@ -64,16 +64,18 @@ The change: rename `handleAdd` to `addIngredients` in `App`. Which tests fail?
 
 ### A rehearsal script
 
-Rehearse with your own Capstone open: the deployed site, the repository in Visual Studio Code with `npm run dev` running, a terminal for `npm test`, and your PDF.
+Your presentation is live on Zoom: set aside at least 15 minutes, keep your camera on, share your screen, show your deployed app's primary flow, walk through what you built and the decisions you made, say what you learned, and answer your instructor's questions.
+Rehearse with your own Capstone open, the way you will have it on the day: the deployed site, the repository in Visual Studio Code with `npm run dev` running, a terminal for `npm test`, and your PDF.
 Time yourself, and say each part out loud.
 
 1. **The flow, on the deployed site:** who the user is, and the primary flow from the first page to the result, in under two minutes.
 2. **One piece of state:** pick the most important value and give its row of your state map: where it lives, what changes it, and who reads it, with the file open at the line.
 3. **One request:** the effect and its dependencies, then a failure on purpose: Offline in the Network tab, the error, and the recovery.
 4. **One route:** a direct address with a parameter, a refresh, a bad id, and an address that matches nothing.
-5. **One change:** pick a label, a message, or a validation rule; say which file and line change and which tests will fail; make the change, run `npm test`, and show that only those tests failed before you update them.
+5. **One change:** pick a label, a message, or a validation rule; say which file and line change and which tests will fail.
+   In rehearsal, also make the change, run `npm test`, and check that only those tests failed, then undo it; in the presentation, explaining it is enough unless your instructor asks you to show it.
 
-Do it twice: once on your own, and once with someone who picks the value, the route, and the change for you, because in the defense you will not pick them.
+Do it twice: once on your own, and once with someone who picks the value, the route, and the change for you, because in the presentation your instructor may ask about ones you did not pick.
 
 ### When you do not know
 

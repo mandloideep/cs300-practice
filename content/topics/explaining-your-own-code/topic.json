@@ -2,11 +2,11 @@
   "id": "explaining-your-own-code",
   "title": "Explaining your own code",
   "area": "react",
-  "summary": "Practice the questions the Capstone defense asks, on a small recipe app you have not seen before: where each piece of state lives, what each effect depends on, which route renders which component, and which tests a requested change affects. You will finish with a short script for explaining your own app the same way.",
+  "summary": "Practice the questions your instructor may ask in your Capstone presentation, on a small recipe app you have not seen before: where each piece of state lives, what each effect depends on, which route renders which component, and which tests a requested change affects. You will finish with a short script for explaining your own app the same way.",
   "prerequisites": ["url-state", "testing-react-components"],
   "minutes": 30,
-  "updated": "2026-11-10",
-  "changeNote": "First version.",
+  "updated": "2026-12-02",
+  "changeNote": "Now describes the live Capstone presentation on December 8-9, which replaced the earlier defense.",
   "links": [
     {
       "kind": "reading",

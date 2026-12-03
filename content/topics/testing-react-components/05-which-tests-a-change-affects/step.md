@@ -4,7 +4,7 @@ mode: read
 ---
 
 A test suite is most useful at the moment you change something, because it tells you what the change broke before anyone else finds it.
-To use it that way you need to know, before you run anything, which tests a change should affect, and that is also a question the Capstone defense asks when it selects a small change for you to explain.
+To use it that way you need to know, before you run anything, which tests a change should affect, and that is also a question your instructor may ask in your Capstone presentation, about a small change to your app.
 This step reads the nine tests you wrote as a map from behaviors to files, and answers that question for four changes.
 
 ## The map
@@ -86,7 +86,7 @@ You rename the `visible` variable in `ProductsPage` to `matching`. Which tests f
 ```
 
 ```quiz
-In the defense you are asked to make the empty-search message say `Nothing matches zzz.` What do you run after the change?
+In your presentation you are asked how you would make the empty-search message say `Nothing matches zzz.` What do you run after the change?
 - Nothing; a text change cannot break anything
 = `npm test`, expecting the empty-search test to fail until its expected text is updated
 - `npm run build`, because tests only run in the deploy workflow

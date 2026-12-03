@@ -3,7 +3,7 @@ title: Which route renders what
 mode: read
 ---
 
-The third defense question is about routes: for a given address, which component renders, what it reads from the address, and what a user sees for an address you did not plan for.
+A third likely question is about routes: for a given address, which component renders, what it reads from the address, and what a user sees for an address you did not plan for.
 Answering it means reading the `Routes` as a table, the way React Router does, and checking the addresses a user can type, not only the ones your links produce.
 Step through the picture with this app's routes, matching `/recipes/new`.
 
@@ -69,7 +69,7 @@ React Router ignores a trailing slash when it matches, so `/list/` is `/list`.
 The table is also a test plan: one direct address per row, plus one bad parameter and one address no row matches.
 [Capstone release check](#/topic/capstone-release-check/2) walks that plan on a built site, where a refresh and a typed address reach the host before they reach React.
 
-### Saying it in the defense
+### Saying it in your presentation
 
 "Every address goes to `Routes` in `App`; `/recipes/2` matches `/recipes/:id`, so `RecipePage` renders and reads `2` with `useParams`, and builds the data address from it; an address nothing matches falls to `*` and `NotFoundPage`."
 Then type a bad id and an unknown address into the deployed site and show both pages.
